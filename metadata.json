@@ -1,0 +1,6 @@
+{
+  "name": "AéroSim — Simulateur de Drone Quadricoptère",
+  "description": "Simulation physique 3D avancée de drone quadricoptère à 240 Hz avec stabilisation PID, mode Angle, maintien d'altitude et HUD télémétrique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
